@@ -1,12 +1,11 @@
 #include "SwapMutation.hpp"
 
-void SwapMutation::mutate(Chromosome& chromosome, double mutation_rate, std::mt19937& rng) {
+void SwapMutation::mutate(Chromosome& chromosome, const double mutation_rate, std::mt19937& rng) {
     if (chromosome.genes.size() < 2) {
         return;
     }
 
-    std::uniform_real_distribution<double> prob_dist{ 0.0, 1.0 };
-    if (prob_dist(rng) > mutation_rate) {
+    if (std::uniform_real_distribution<double> prob_dist{ 0.0, 1.0 }; prob_dist(rng) > mutation_rate) {
         return;
     }
 

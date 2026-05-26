@@ -13,7 +13,6 @@ std::pair<Chromosome, Chromosome> PmxCrossover::crossover(
         return { parent1, parent2 };
     }
 
-    // Select distinct crossover points
     std::uniform_int_distribution<size_t> dist{ 0, n - 1 };
     size_t cp1{ dist(rng) };
     size_t cp2{ dist(rng) };

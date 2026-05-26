@@ -2,7 +2,7 @@
 #include <algorithm>
 #include <stdexcept>
 
-Population::Population(size_t reserve_capacity) {
+Population::Population(const size_t reserve_capacity) {
     individuals_.reserve(reserve_capacity);
 }
 
@@ -25,11 +25,11 @@ const Chromosome& Population::get_best() const {
     return individuals_.front();
 }
 
-Chromosome& Population::operator[](size_t index) {
+Chromosome& Population::operator[](const size_t index) {
     return individuals_[index];
 }
 
-const Chromosome& Population::operator[](size_t index) const {
+const Chromosome& Population::operator[](const size_t index) const {
     return individuals_[index];
 }
 

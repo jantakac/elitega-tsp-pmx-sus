@@ -2,7 +2,7 @@
 #include <stdexcept>
 #include <format>
 
-DistanceMatrix::DistanceMatrix(size_t num_villages, std::vector<uint32_t> distances)
+DistanceMatrix::DistanceMatrix(const size_t num_villages, std::vector<uint32_t> distances)
     : num_villages_{ num_villages }, distances_{ std::move(distances) } {
     if (distances_.size() != num_villages_ * num_villages_) {
         throw std::invalid_argument("Distance matrix size mismatch.");
