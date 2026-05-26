@@ -1,0 +1,316 @@
+315
+Klokočov 
+Raková 
+Zákopčie 
+Staškov 
+Turzovka 
+Olešná 
+Podvysoká 
+Dlhá nad Kysucou 
+Korňa 
+Nesluša 
+Rudinská 
+Rudina 
+Rudinka 
+Dlhé Pole 
+Veľké Rovné 
+Makov 
+Vysoká nad Kysucou 
+Divina 
+Svrčinovec 
+Čadca 
+Skalité 
+Čierne 
+Oščadnica 
+Zborov nad Bystricou 
+Klubina 
+Stará Bystrica 
+Nová Bystrica 
+Radôstka 
+Lutiše 
+Dunajov 
+Lodno 
+Povina 
+Kysucké Nové Mesto 
+Radoľa 
+Lopušné Pažite 
+Dolný Vadičov 
+Kysucký Lieskovec 
+Krásno nad Kysucou 
+Ochodnica 
+Oravská Lesná 
+Zákamenné 
+Breza 
+Krušetnica 
+Lokca 
+Vasiľov 
+Babín 
+Hruštín 
+Lomná 
+Novoť 
+Beňadovo 
+Mútne 
+Oravské Veselé 
+Rabčice 
+Zubrohlava 
+Bobrov 
+Rabča 
+Klin 
+Námestovo 
+Oravská Jasenica 
+Vavrečka 
+Dlhá nad Oravou 
+Krivá 
+Podbiel 
+Nižná 
+Tvrdošín 
+Štefanov nad Oravou 
+Oravská Polhora 
+Sihelné 
+Oravský Biely Potok 
+Trstená 
+Liesek 
+Čimhová 
+Vitanová 
+Hladovka 
+Suchá Hora 
+Zábiedovo 
+Brezovica 
+Habovka 
+Kolárovice 
+Bytča 
+Kotešová 
+Svederník 
+Štiavnik 
+Hvozdnica 
+Maršová 
+Predmier 
+Jablonové 
+Horný Hričov 
+Hričovské Podhradie 
+Paština Závada 
+Bitarová 
+Ovčiarsko 
+Dolný Hričov 
+Hôrky 
+Brezany 
+Lietava 
+Podhorie 
+Lietavská Lúčka 
+Žilina 
+Divinka 
+Rosina 
+Višňové 
+Turie 
+Porúbka 
+Lietavská Svinná - Babkov 
+Stránske 
+Rajecké Teplice 
+Konská 
+Kunerad 
+Kamenná Poruba 
+Kľače 
+Zbyňov 
+Jasenové 
+Rajec 
+Ďurčiná 
+Veľká Čierna 
+Malá Čierna 
+Rajecká Lesná 
+Fačkov 
+Hlboké nad Váhom 
+Šuja 
+Petrovice 
+Snežnica 
+Horný Vadičov 
+Kotrčiná Lúčka 
+Teplička nad Váhom 
+Nededza 
+Gbeľany 
+Krasňany 
+Stráža 
+Dolná Tižina 
+Lysica 
+Belá 
+Terchová 
+Zázrivá 
+Nezbudská Lúčka 
+Strečno 
+Stráňavy 
+Mojš 
+Vrútky 
+Sučany 
+Lipovec 
+Turčianske Kľačany 
+Krpeľany 
+Ratkovo 
+Nolčovo 
+Turany 
+Turčianska Štiavnička 
+Sklabinský Podzámok 
+Šútovo 
+Podhradie 
+Sklabiňa 
+Záborie 
+Turčianske Jaseno 
+Belá - Dulice 
+Diaková 
+Dražkovce 
+Martin 
+Dolný Kalník 
+Horný Kalník 
+Žabokreky 
+Košťany nad Turcom 
+Bystrička 
+Trebostovo 
+Trnovo 
+Kraľovany 
+Ľubochňa 
+Turčiansky Peter 
+Párnica 
+Žaškov 
+Istebné 
+Veličná 
+Oravská Poruba 
+Vyšný Kubín 
+Jasenová 
+Stankovany 
+Hubová 
+Ružomberok 
+Liptovská Štiavnica 
+Ludrová 
+Štiavnička 
+Lisková 
+Sliače 
+Martinček 
+Likavka 
+Valaská Dubová 
+Komjatná 
+Leštiny 
+Osádka 
+Lúčky 
+Liptovský Michal 
+Ivachnová 
+Liptovská Teplá 
+Turík 
+Bešeňová 
+Kalameny 
+Potok 
+Bobrovník 
+Vlachy 
+Bukovina 
+Liptovská Anna 
+Prosiek 
+Ižipovce 
+Liptovská Sielnica 
+Liptovský Trnovec 
+Malatiná 
+Veľké Borové 
+Malé Borové 
+Kvačany 
+Liptovské Matiašovce 
+Liptovské Beharovce 
+Pucov 
+Pokryváč 
+Medzibrodie nad Oravou 
+Oravský Podzámok 
+Pribiš 
+Horná Lehota 
+Chlebnice 
+Sedliacka Dubová 
+Galovany 
+Svätý Kríž 
+Ľubeľa 
+Dúbrava 
+Liptovské Kľačany 
+Lazisko 
+Malatíny 
+Partizánska Ľupča 
+Švošov 
+Dolný Kubín 
+Bziny 
+Huty 
+Zuberec 
+Pavlova Ves 
+Bobrovček 
+Jalovec 
+Smrečany 
+Veterná Poruba 
+Liptovský Ondrej 
+Žiar 
+Bobrovec 
+Liptovský Mikuláš 
+Trstené 
+Závažná Poruba 
+Liptovský Ján 
+Liptovský Hrádok 
+Kráľova Lehota 
+Liptovská Porúbka 
+Liptovský Peter 
+Vavrišovo 
+Podtureň 
+Jamník 
+Beňadiková 
+Pribylina 
+Konská 
+Jakubovany 
+Liptovská Kokava 
+Hybe 
+Východná 
+Uhorská Ves 
+Važec 
+Dubové 
+Veľký Čepčín 
+Malý Čepčín 
+Ivančiná 
+Abramová 
+Ondrašová 
+Moškovec 
+Blažovce 
+Jazernica 
+Bodorová 
+Blatnica 
+Mošovce 
+Socovce 
+Laskár 
+Karlová 
+Rakovo 
+Príbovce 
+Turčiansky Ďur 
+Ležiachov 
+Slovany 
+Kláštor pod Znievom 
+Folkušová 
+Necpaly 
+Ďanová 
+Benice 
+Valča 
+Rakša 
+Čremošné 
+Háj 
+Turček 
+Sklené 
+Turčianske Teplice 
+Horná Štubňa 
+Čičmany 
+Slovenské Pravno 
+Brieštie 
+Budiš 
+Jasenovo 
+Liešno 
+Rudno 
+Kaľamenová 
+Vrícko 
+Liptovská Osada 
+Liptovská Lúžna 
+Demänovská Dolina 
+Vyšná Boca 
+Nižná Boca 
+Malužiná 
+Liptovské Revúce 
+Súľov - Hradná 
+Varín 
+Ťapešovo 
+Gôtovany 
+Pavčina Lehota 
+Borcová 
