@@ -147,7 +147,7 @@
     <ClCompile Include="PmxCrossover.cpp" />
     <ClCompile Include="Population.cpp" />
     <ClCompile Include="SusSelection.cpp" />
-    <ClCompile Include="SusSelection.hpp" />
+    <ClInclude Include="SusSelection.hpp" />
     <ClCompile Include="SwapMutation.cpp" />
   </ItemGroup>
   <ItemGroup>

@@ -51,6 +51,9 @@
     <ClInclude Include="GeneticAlgorithm.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="SusSelection.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="DistanceMatrix.cpp">
@@ -64,9 +67,6 @@
     </ClCompile>
     <ClCompile Include="FitnessEvaluator.cpp">
       <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="SusSelection.hpp">
-      <Filter>Header Files</Filter>
     </ClCompile>
     <ClCompile Include="SusSelection.cpp">
       <Filter>Source Files</Filter>

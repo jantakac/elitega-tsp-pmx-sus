@@ -8,8 +8,13 @@
 #include <random>
 #include <filesystem>
 #include <format>
+#include <windows.h>
 
 int main() {
+#if defined(_WIN32) || defined(_WIN64)
+    SetConsoleOutputCP(CP_UTF8);
+#endif
+	std::ios_base::sync_with_stdio(false);
     try {
         const std::filesystem::path ids_path{ "S_CZA_0315_0001_J.txt" };
         const std::filesystem::path names_path{ "S_CZA_0315_0001_N.txt" };
@@ -100,6 +105,7 @@ int main() {
         std::cerr << std::format("Fatal Execution Error: {}\n", e.what());
         return 1;
     }
-
+    std::cout << "Press Enter to exit...\n";
+    std::cin.get();
     return 0;
 }
